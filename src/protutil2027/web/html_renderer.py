@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 from pathlib import Path
@@ -56,6 +57,90 @@ _APP_CSS = """
       color: #cbd5e1;
       padding: 2px 8px;
       border-radius: 999px;
+    }
+    .topbar-logout {
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #e2e8f0;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .topbar-logout:hover {
+      background: #334155;
+    }
+    .auth-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .auth-card {
+      width: 100%;
+      max-width: 380px;
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    }
+    .auth-title {
+      margin: 0 0 6px;
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+    .auth-sub {
+      margin: 0 0 18px;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+    .auth-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #334155;
+    }
+    .auth-field input {
+      padding: 9px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+    .auth-field input:focus {
+      border-color: #2d2a6e;
+      box-shadow: 0 0 0 3px rgba(45, 42, 110, 0.14);
+    }
+    .auth-btn {
+      width: 100%;
+      padding: 10px 14px;
+      border: none;
+      border-radius: 8px;
+      background: #2d2a6e;
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .auth-btn:hover {
+      background: #232059;
+    }
+    .auth-err {
+      margin-top: 10px;
+      min-height: 1.1em;
+      font-size: 0.82rem;
+      color: #dc2626;
+      font-weight: 600;
     }
     .top-search-wrap {
       position: relative;
@@ -1635,13 +1720,19 @@ def render_gene_browser_html(
 """
 
 
+def compute_auth_token(username: str, password: str) -> str:
+    """Compute SHA-256 hex digest for client-side login gate."""
+    return hashlib.sha256(f"{username}:{password}".encode("utf-8")).hexdigest()
+
+
 def render_web_app_html(
     api_mode: str = "static",
     initial_gene: str = "Neos",
+    auth_token_hash: str | None = None,
 ) -> str:
     """
     Render the full-dataset web application shell with a top live-search autocomplete bar
-    and left Gene Lookup sidebar.
+    and optional client-side username/password login gate.
 
     `api_mode`:
       - `"static"`: fetches `./index.json` and `./genes/<file_key>.json`
@@ -1650,6 +1741,7 @@ def render_web_app_html(
     loader_js = """
     const API_MODE = """ + json.dumps(api_mode) + """;
     const INITIAL_GENE = """ + json.dumps(initial_gene) + """;
+    const AUTH_HASH = """ + json.dumps(auth_token_hash) + """;
     let GENE_INDEX = [];
     const GENE_MAP = {};
 
@@ -1767,6 +1859,54 @@ def render_web_app_html(
       });
     });
 
+    async function sha256Hex(text) {
+      if (window.crypto && window.crypto.subtle) {
+        const bytes = new TextEncoder().encode(text);
+        const buf = await window.crypto.subtle.digest("SHA-256", bytes);
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+      }
+      function rotr(n, x) { return (x >>> n) | (x << (32 - n)); }
+      const K = [
+        0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+        0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+        0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+        0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+        0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+        0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+        0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+        0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+      ];
+      let H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+      const msg = unescape(encodeURIComponent(text));
+      const l = msg.length;
+      const words = [];
+      for (let i = 0; i < l; i++) words[i >> 2] |= msg.charCodeAt(i) << (24 - (i % 4) * 8);
+      words[l >> 2] |= 0x80 << (24 - (l % 4) * 8);
+      words[(((l + 8) >> 6) << 4) + 15] = l * 8;
+      const W = new Array(64);
+      for (let i = 0; i < words.length; i += 16) {
+        let [a, b, c, d, e, f, g, h] = H;
+        for (let t = 0; t < 64; t++) {
+          if (t < 16) W[t] = words[i + t] | 0;
+          else {
+            const s0 = rotr(7, W[t - 15]) ^ rotr(18, W[t - 15]) ^ (W[t - 15] >>> 3);
+            const s1 = rotr(17, W[t - 2]) ^ rotr(19, W[t - 2]) ^ (W[t - 2] >>> 10);
+            W[t] = (W[t - 16] + s0 + W[t - 7] + s1) | 0;
+          }
+          const S1 = rotr(6, e) ^ rotr(11, e) ^ rotr(25, e);
+          const ch = (e & f) ^ (~e & g);
+          const temp1 = (h + S1 + ch + K[t] + W[t]) | 0;
+          const S0 = rotr(2, a) ^ rotr(13, a) ^ rotr(22, a);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) | 0;
+          h = g; g = f; f = e; e = (d + temp1) | 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) | 0;
+        }
+        H = [H[0]+a, H[1]+b, H[2]+c, H[3]+d, H[4]+e, H[5]+f, H[6]+g, H[7]+h].map(x => x | 0);
+      }
+      return H.map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
+    }
+
     async function boot() {
       const idxUrl = API_MODE === "api" ? "/api/index" : "./index.json";
       const resp = await fetch(idxUrl);
@@ -1784,8 +1924,77 @@ def render_web_app_html(
       }
       if (startGene) await loadAndSelectGene(startGene);
     }
-    boot();
+
+    const AUTH_KEY = "protiso_auth_v1";
+    const authOverlay = document.getElementById("authOverlay");
+    const logoutBtn = document.getElementById("topLogoutBtn");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        sessionStorage.removeItem(AUTH_KEY);
+        window.location.reload();
+      });
+    }
+
+    if (AUTH_HASH) {
+      const saved = sessionStorage.getItem(AUTH_KEY);
+      if (saved === AUTH_HASH) {
+        if (authOverlay) authOverlay.style.display = "none";
+        if (logoutBtn) logoutBtn.style.display = "inline-block";
+        boot();
+      } else {
+        const form = document.getElementById("authForm");
+        const errEl = document.getElementById("authErr");
+        const userEl = document.getElementById("authUser");
+        const passEl = document.getElementById("authPass");
+        if (form) {
+          form.addEventListener("submit", async e => {
+            e.preventDefault();
+            errEl.textContent = "";
+            const digest = await sha256Hex(`${userEl.value}:${passEl.value}`);
+            if (digest === AUTH_HASH) {
+              sessionStorage.setItem(AUTH_KEY, AUTH_HASH);
+              if (authOverlay) authOverlay.style.display = "none";
+              if (logoutBtn) logoutBtn.style.display = "inline-block";
+              boot();
+            } else {
+              errEl.textContent = "Invalid username or password.";
+              passEl.value = "";
+              passEl.focus();
+            }
+          });
+        }
+      }
+    } else {
+      boot();
+    }
     """
+
+    auth_overlay_html = (
+        """  <div id="authOverlay" class="auth-overlay">
+    <form id="authForm" class="auth-card" autocomplete="on">
+      <h2 class="auth-title">ProteinIsoform2027</h2>
+      <p class="auth-sub">Sign in to view the transcript &amp; protein isoform browser.</p>
+      <label class="auth-field">
+        <span>Username</span>
+        <input id="authUser" type="text" required autocomplete="username" />
+      </label>
+      <label class="auth-field">
+        <span>Password</span>
+        <input id="authPass" type="password" required autocomplete="current-password" />
+      </label>
+      <button type="submit" class="auth-btn">Sign In</button>
+      <div id="authErr" class="auth-err"></div>
+    </form>
+  </div>
+"""
+        if auth_token_hash
+        else ""
+    )
+    logout_btn_html = (
+        '    <button id="topLogoutBtn" type="button" class="topbar-logout" style="display:none;">Log out</button>\n'
+        if auth_token_hash
+        else ""
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -1797,7 +2006,7 @@ def render_web_app_html(
 </head>
 <body>
   {_SHARED_SVG_DEFS}
-  <header class="topbar">
+{auth_overlay_html}  <header class="topbar">
     <div class="topbar-brand">
       <span>ProtUtil2027</span>
       <span id="geneCountBadge" class="topbar-count">Loading...</span>
@@ -1807,7 +2016,7 @@ def render_web_app_html(
              placeholder="Search gene name, alias (e.g. cdH1), or ID (e.g. G5386)..." />
       <div id="searchDropdown" class="search-dropdown"></div>
     </div>
-  </header>
+{logout_btn_html}  </header>
   <main class="main-area">
     <div id="geneMount" class="page">
       <div class="card">Loading gene browser...</div>

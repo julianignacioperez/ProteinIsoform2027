@@ -297,6 +297,8 @@ def export_json_bundle(
     genes: Mapping[str, Gene],
     output_dir: str | Path,
     events_by_type: Mapping[str, list[SpliceEvent]] | None = None,
+    auth_user: str | None = None,
+    auth_password: str | None = None,
 ) -> Path:
     """
     Export a static-site-ready JSON bundle (`index.json` + `genes/<gene_name>.json`)
@@ -361,9 +363,14 @@ def export_json_bundle(
     with (out / "index.json").open("w", encoding="utf-8") as fh:
         json.dump(index_entries, fh)
 
-    from ..web.html_renderer import render_web_app_html
+    from ..web.html_renderer import compute_auth_token, render_web_app_html
 
+    auth_hash = (
+        compute_auth_token(auth_user, auth_password)
+        if auth_user and auth_password
+        else None
+    )
     with (out / "index.html").open("w", encoding="utf-8") as fh:
-        fh.write(render_web_app_html(api_mode="static"))
+        fh.write(render_web_app_html(api_mode="static", auth_token_hash=auth_hash))
 
     return out

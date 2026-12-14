@@ -59,6 +59,8 @@ def main(argv: list[str] | None = None) -> int:
     p_db.add_argument("--dataset-name", default="protiso", help="Dataset name metadata.")
     p_db.add_argument("--control-label", default="Control", help="Control condition label.")
     p_db.add_argument("--test-label", default="Test", help="Test condition label.")
+    p_db.add_argument("--auth-user", default=None, help="Optional login gate username for static index.html.")
+    p_db.add_argument("--auth-password", default=None, help="Optional login gate password for static index.html.")
 
     # pst
     p_pst = subparsers.add_parser("pst", help="Compute PST score table and heatmap.")
@@ -143,7 +145,13 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(f"Wrote SQLite database: {db_out}")
         if args.json_dir:
-            j_out = export_json_bundle(genes, args.json_dir, events_by_type=events)
+            j_out = export_json_bundle(
+                genes,
+                args.json_dir,
+                events_by_type=events,
+                auth_user=args.auth_user,
+                auth_password=args.auth_password,
+            )
             print(f"Wrote web JSON bundle: {j_out}")
         return 0
 

@@ -176,6 +176,19 @@ class TestWebVisualizer(unittest.TestCase):
             self.assertIn(token, browser_doc)
         self.assertNotIn("Gene Lookup", browser_doc)
 
+    def test_web_app_optional_login_gate(self) -> None:
+        from protutil2027.web.html_renderer import compute_auth_token, render_web_app_html
+
+        open_doc = render_web_app_html(api_mode="static")
+        self.assertNotIn('id="authOverlay"', open_doc)
+        self.assertIn("const AUTH_HASH = null;", open_doc)
+
+        token = compute_auth_token("eric", "my-secret-pw")
+        gated_doc = render_web_app_html(api_mode="static", auth_token_hash=token)
+        self.assertIn('id="authOverlay"', gated_doc)
+        self.assertIn(token, gated_doc)
+        self.assertNotIn("my-secret-pw", gated_doc)
+
 
 if __name__ == "__main__":
     unittest.main()
