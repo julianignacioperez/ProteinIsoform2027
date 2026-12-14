@@ -1,0 +1,4092 @@
+{
+  "14-3-3epsilon": {
+    "gene_id": "G8899",
+    "transcript_ids": [
+      "G8899.15",
+      "G8899.17",
+      "G8899.2",
+      "G8899.20",
+      "G8899.21",
+      "G8899.22",
+      "G8899.35",
+      "G8899.11",
+      "G8899.26",
+      "G8899.28",
+      "G8899.3",
+      "G8899.8",
+      "G8899.9"
+    ],
+    "score": [
+      0.0,
+      0.0,
+      109649638936.07474
+    ],
+    "score_norm": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "score_T": [
+      286248838591.8767,
+      135295159510.21407,
+      146175300133.49207
+    ],
+    "score_norm_T": [
+      0.5042083992591245,
+      0.23831347627374738,
+      0.2574781244671282
+    ],
+    "pst_table": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pst_table_T": [
+      0.9998999370843115,
+      0.5106070442966921,
+      0.4726014685249242
+    ],
+    "denom": 109649638936.07474,
+    "denom_T": 286277484351.6569,
+    "tss_sum": 0.0,
+    "tts_sum": 0.0,
+    "as_sum": 114.0,
+    "tss_sum_T": 44.0,
+    "tts_sum_T": 102.0,
+    "as_sum_T": 124.0,
+    "as_events": [
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.071
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 460.199
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.15",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.159
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.15",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.048
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.22",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.003
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.35",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.018
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.316
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.15",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.119
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.28",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.019
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 5129.219
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.15",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.09
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.15",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.09
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.15",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.047
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 135.835
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.2",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 135.835
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.328
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.328
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.164
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.164
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.062
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.062
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248218
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.04
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.04
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.11",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.39
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.11",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.39
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.426
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.426
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.28",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.037
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.28",
+        "t_cyte": "G8899.17",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.037
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 1513.966
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.3",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1513.966
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.17",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.278
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248218
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.004
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.17",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.004
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.11",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 3144.919
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 2544.054
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.28",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 280.462
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.2",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.213
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.2",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 1638.382
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.2",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1638.382
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.9",
+        "t_cyte": "G8899.2",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 65.584
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 2.343
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.26",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.404
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.28",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.173
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 20411.152
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.8",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.208
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.8",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.208
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.20",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.211
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.996
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.26",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.013
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.28",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.07
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 10846.228
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.21",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.02
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.21",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.02
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.21",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.107
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.261
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.22",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.125
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.28",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.015
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 4594.924
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.22",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.092
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.22",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.092
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.22",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.042
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.079
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.35",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.178
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.28",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.001
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.3",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 3319.898
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.35",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215,
+          18248233
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.123
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.35",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.123
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.35",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248215
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.028
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1.739
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.11",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248233
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.278
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.26",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.073
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.26",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248233
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.278
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.28",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.123
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.28",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248233
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.026
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.3",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 18260.824
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.9",
+        "t_cyte": "G8899.3",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248233
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 730.982
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248151,
+          18248233
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.181
+      },
+      {
+        "gene": "14-3-3epsilon",
+        "t_gonia": "G8899.8",
+        "t_cyte": "G8899.9",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          18248339,
+          18248417
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.181
+      }
+    ]
+  },
+  "14-3-3zeta": {
+    "gene_id": "G3104",
+    "transcript_ids": [
+      "G3104.11",
+      "G3104.15",
+      "G3104.41",
+      "G3104.48",
+      "G3104.6",
+      "G3104.61",
+      "G3104.68",
+      "G3104.70",
+      "G3104.71",
+      "G3104.77",
+      "G3104.18",
+      "G3104.42",
+      "G3104.75"
+    ],
+    "score": [
+      0.0,
+      0.0,
+      14546026226.44103
+    ],
+    "score_norm": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "score_T": [
+      17427400326.041267,
+      13322345346.929165,
+      22521005083.848007
+    ],
+    "score_norm_T": [
+      0.3271476387783146,
+      0.25008743367905245,
+      0.422764927542633
+    ],
+    "pst_table": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pst_table_T": [
+      0.7342691654079386,
+      0.9488781629899802,
+      0.5613107644373538
+    ],
+    "denom": 14546026226.44103,
+    "denom_T": 23734348583.68199,
+    "tss_sum": 0.0,
+    "tts_sum": 0.0,
+    "as_sum": 78.0,
+    "tss_sum_T": 84.0,
+    "tts_sum_T": 88.0,
+    "as_sum_T": 140.0,
+    "as_events": [
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.11",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.025
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.025
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.18
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.48",
+        "t_cyte": "G3104.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.009
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.11",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.11
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.71",
+        "t_cyte": "G3104.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.062
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.005
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.77",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.005
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.006
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.18",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.006
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.18",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.006
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.11",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.037
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.037
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 147.963
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.11",
+        "t_cyte": "G3104.75",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          10107859,
+          10107974
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 147.963
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.15",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.173
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.48",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.018
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.03
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.057
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.15",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.006
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.15",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.006
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.15",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 396.93
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.6",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.494
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.178
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.367
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.18",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.367
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.42",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.214
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.41",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 1812.23
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.48",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.091
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.48",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.014
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.48",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.023
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.48",
+        "t_cyte": "G3104.18",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.023
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.48",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.029
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.48",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 240.663
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.122
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.24
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.42",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.028
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.42",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.028
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.6",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 1511.568
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.77",
+        "t_cyte": "G3104.61",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.003
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.18",
+        "t_cyte": "G3104.61",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.011
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.61",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.05
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.61",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 72.025
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.77",
+        "t_cyte": "G3104.68",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 75.55
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.18",
+        "t_cyte": "G3104.68",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 189.455
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.68",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 427.491
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.68",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.001
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.70",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.147
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.70",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.303
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.70",
+        "t_cyte": "G3104.42",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.169
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.70",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 1518.528
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.71",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.066
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.71",
+        "t_cyte": "G3104.18",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.132
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.71",
+        "t_cyte": "G3104.42",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.033
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.71",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10105941,
+          10106289
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 780.965
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.18",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10106289,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.004
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.77",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10106289,
+          10106634
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.043
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.77",
+        "t_cyte": "G3104.75",
+        "event_type": "mutually_exclusive",
+        "sign": 1,
+        "coords": [
+          10105825,
+          10106289,
+          10106634
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 97.327
+      },
+      {
+        "gene": "14-3-3zeta",
+        "t_gonia": "G3104.42",
+        "t_cyte": "G3104.18",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          10099738,
+          10099850,
+          10104256
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.083
+      }
+    ]
+  },
+  "Acf": {
+    "gene_id": "G10166",
+    "transcript_ids": [
+      "G10166.10",
+      "G10166.11",
+      "G10166.16",
+      "G10166.25",
+      "G10166.52",
+      "G10166.7"
+    ],
+    "score": [
+      91114017937.74667,
+      0.0,
+      10585319893.09951
+    ],
+    "score_norm": [
+      0.8959155475455917,
+      0.0,
+      0.10408445245440823
+    ],
+    "score_T": [
+      91617567038.71252,
+      0.0,
+      91639576348.54642
+    ],
+    "score_norm_T": [
+      0.4999399496537295,
+      0.0,
+      0.5000600503462705
+    ],
+    "pst_table": [
+      0.9942649406321912,
+      0.1155103538763513,
+      0.0
+    ],
+    "pst_table_T": [
+      0.9997598274598063,
+      0.9999999999999999,
+      0.0
+    ],
+    "denom": 91639576348.54643,
+    "denom_T": 91639576348.54643,
+    "tss_sum": 8.0,
+    "tts_sum": 0.0,
+    "as_sum": 24.0,
+    "tss_sum_T": 10.0,
+    "tts_sum_T": 0.0,
+    "as_sum_T": 28.0,
+    "as_events": [
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.11",
+        "t_cyte": "G10166.10",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31796212,
+          31796271
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.0
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.11",
+        "t_cyte": "G10166.10",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31799373,
+          31799439
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.0
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.16",
+        "t_cyte": "G10166.10",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31799373,
+          31799439
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.8
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.25",
+        "t_cyte": "G10166.10",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31799373,
+          31799439
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.038
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.10",
+        "t_cyte": "G10166.52",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31799373,
+          31799439
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 247.222
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.7",
+        "t_cyte": "G10166.10",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          31798633,
+          31798693,
+          31798706
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.042
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.7",
+        "t_cyte": "G10166.10",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31799373,
+          31799439
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.042
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.16",
+        "t_cyte": "G10166.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31796212,
+          31796271
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.738
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.25",
+        "t_cyte": "G10166.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31796212,
+          31796271
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.035
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.11",
+        "t_cyte": "G10166.52",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31796212,
+          31796271
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 251.775
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.7",
+        "t_cyte": "G10166.11",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          31798633,
+          31798693,
+          31798706
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.033
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.7",
+        "t_cyte": "G10166.11",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          31796212,
+          31796271
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.033
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.16",
+        "t_cyte": "G10166.7",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          31798633,
+          31798693,
+          31798706
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 8.915
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.25",
+        "t_cyte": "G10166.7",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          31798633,
+          31798693,
+          31798706
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.404
+      },
+      {
+        "gene": "Acf",
+        "t_gonia": "G10166.7",
+        "t_cyte": "G10166.52",
+        "event_type": "alt_three_prime",
+        "sign": 1,
+        "coords": [
+          31798633,
+          31798693,
+          31798706
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 4782.659
+      }
+    ]
+  },
+  "Ack": {
+    "gene_id": "G5127",
+    "transcript_ids": [
+      "G5127.108",
+      "G5127.107",
+      "G5127.109",
+      "G5127.110",
+      "G5127.67",
+      "G5127.78"
+    ],
+    "score": [
+      0.0,
+      715044567.0373068,
+      0.0
+    ],
+    "score_norm": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "score_T": [
+      33029655301.53074,
+      33598593159.804886,
+      33029655301.53074
+    ],
+    "score_norm_T": [
+      0.3314303638186493,
+      0.33713927236270136,
+      0.3314303638186493
+    ],
+    "pst_table": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "pst_table_T": [
+      0.9650197799035112,
+      0.9650197799035112,
+      0.981642305381246
+    ],
+    "denom": 715044567.0373068,
+    "denom_T": 34226920514.34765,
+    "tss_sum": 0.0,
+    "tts_sum": 10.0,
+    "as_sum": 0.0,
+    "tss_sum_T": 16.0,
+    "tts_sum_T": 22.0,
+    "as_sum_T": 16.0,
+    "as_events": []
+  },
+  "Acsl": {
+    "gene_id": "G2939",
+    "transcript_ids": [
+      "G2939.267",
+      "G2939.148",
+      "G2939.177",
+      "G2939.21",
+      "G2939.33",
+      "G2939.74",
+      "G2939.84",
+      "G2939.218",
+      "G2939.219",
+      "G2939.222",
+      "G2939.242",
+      "G2939.243",
+      "G2939.94"
+    ],
+    "score": [
+      61635219398.39729,
+      0.0,
+      84716469089.72694
+    ],
+    "score_norm": [
+      0.42114457328860067,
+      0.0,
+      0.5788554267113993
+    ],
+    "score_T": [
+      80516098096.54117,
+      69662310944.78311,
+      92087873797.93912
+    ],
+    "score_norm_T": [
+      0.33234545539282184,
+      0.2875443917674752,
+      0.38011015283970295
+    ],
+    "pst_table": [
+      0.6693120657087482,
+      0.919957055064379,
+      0.0
+    ],
+    "pst_table_T": [
+      0.8716647763419313,
+      0.996940460547887,
+      0.7541620138663298
+    ],
+    "denom": 92087417149.92169,
+    "denom_T": 92370484940.82639,
+    "tss_sum": 94.0,
+    "tts_sum": 0.0,
+    "as_sum": 96.0,
+    "tss_sum_T": 140.0,
+    "tts_sum_T": 114.0,
+    "as_sum_T": 146.0,
+    "as_events": [
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.94",
+        "t_cyte": "G2939.267",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.089
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.148",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 909.061
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.177",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1020.784
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.33",
+        "t_cyte": "G2939.21",
+        "event_type": "alt_five_prime",
+        "sign": 1,
+        "coords": [
+          8665870,
+          8666311,
+          8674647
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.008
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.21",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1291.205
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.33",
+        "t_cyte": "G2939.74",
+        "event_type": "exon_skipping",
+        "sign": 1,
+        "coords": [
+          8666311,
+          8666768,
+          8674647
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.011
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.33",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 1872.449
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.84",
+        "t_cyte": "G2939.74",
+        "event_type": "exon_skipping",
+        "sign": 1,
+        "coords": [
+          8666311,
+          8666768,
+          8674647
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.044
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.74",
+        "t_cyte": "G2939.94",
+        "event_type": "exon_skipping",
+        "sign": 1,
+        "coords": [
+          8666311,
+          8666768,
+          8674647
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 949.635
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.74",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 949.635
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.84",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 4836.233
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.94",
+        "t_cyte": "G2939.218",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.09
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.219",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.549
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.94",
+        "t_cyte": "G2939.222",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 1.229
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.242",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.145
+      },
+      {
+        "gene": "Acsl",
+        "t_gonia": "G2939.243",
+        "t_cyte": "G2939.94",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          8679134,
+          8680012
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 4344.63
+      }
+    ]
+  },
+  "ADD1": {
+    "gene_id": "G3271",
+    "transcript_ids": [
+      "G3271.12",
+      "G3271.20",
+      "G3271.38",
+      "G3271.39",
+      "G3271.29"
+    ],
+    "score": [
+      0.0,
+      1281776454.077527,
+      6217008961.958513
+    ],
+    "score_norm": [
+      0.0,
+      0.17093120858432184,
+      0.8290687914156781
+    ],
+    "score_T": [
+      0.0,
+      6342446092.34127,
+      6217008961.958513
+    ],
+    "score_norm_T": [
+      0.0,
+      0.504993733001967,
+      0.49500626699803296
+    ],
+    "pst_table": [
+      0.0,
+      1.0,
+      0.20617252796652483
+    ],
+    "pst_table_T": [
+      0.0,
+      0.9801707646114887,
+      0.9999471247149179
+    ],
+    "denom": 6217008961.958513,
+    "denom_T": 6342781468.719643,
+    "tss_sum": 0.0,
+    "tts_sum": 8.0,
+    "as_sum": 16.0,
+    "tss_sum_T": 0.0,
+    "tts_sum_T": 14.0,
+    "as_sum_T": 16.0,
+    "as_events": [
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.12",
+        "t_cyte": "G3271.38",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.078
+      },
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.12",
+        "t_cyte": "G3271.39",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.09
+      },
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.20",
+        "t_cyte": "G3271.38",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 852.763
+      },
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.20",
+        "t_cyte": "G3271.39",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 1614.686
+      },
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.29",
+        "t_cyte": "G3271.38",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 215.984
+      },
+      {
+        "gene": "ADD1",
+        "t_gonia": "G3271.29",
+        "t_cyte": "G3271.39",
+        "event_type": "intron_retention",
+        "sign": 1,
+        "coords": [
+          11972148,
+          11972587
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 408.96
+      }
+    ]
+  },
+  "Abl": {
+    "gene_id": "G6295",
+    "transcript_ids": [
+      "G6295.60",
+      "G6295.109",
+      "G6295.68"
+    ],
+    "score": [
+      0.0,
+      0.0,
+      15167405898.053555
+    ],
+    "score_norm": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "score_T": [
+      15167353720.701004,
+      6252329543.915504,
+      15167405898.053555
+    ],
+    "score_norm_T": [
+      0.41455480793416905,
+      0.17088895801786766,
+      0.4145562340479634
+    ],
+    "pst_table": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pst_table_T": [
+      0.9999965599026689,
+      1.0,
+      0.41222141649930205
+    ],
+    "denom": 15167405898.053555,
+    "denom_T": 15167405898.053555,
+    "tss_sum": 0.0,
+    "tts_sum": 0.0,
+    "as_sum": 6.0,
+    "tss_sum_T": 4.0,
+    "tts_sum_T": 4.0,
+    "as_sum_T": 6.0,
+    "as_events": [
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.60",
+        "t_cyte": "G6295.109",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          16646810,
+          16631430,
+          16629206
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.026
+      },
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.60",
+        "t_cyte": "G6295.109",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          16626528,
+          16626273,
+          16625274
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.026
+      },
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.60",
+        "t_cyte": "G6295.109",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          16623637,
+          16623288
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.026
+      },
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.60",
+        "t_cyte": "G6295.68",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          16623637,
+          16623288
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 3126.139
+      },
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.109",
+        "t_cyte": "G6295.68",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          16646810,
+          16631430,
+          16629206
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 4457.538
+      },
+      {
+        "gene": "Abl",
+        "t_gonia": "G6295.109",
+        "t_cyte": "G6295.68",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          16626528,
+          16626273,
+          16625274
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 4457.538
+      }
+    ]
+  },
+  "ACC": {
+    "gene_id": "G2862",
+    "transcript_ids": [
+      "G2862.160",
+      "G2862.55",
+      "G2862.162",
+      "G2862.60",
+      "G2862.45",
+      "G2862.159",
+      "G2862.79"
+    ],
+    "score": [
+      12179519772.350042,
+      0.0,
+      4174896422.133552
+    ],
+    "score_norm": [
+      0.7447236041637634,
+      0.0,
+      0.25527639583623657
+    ],
+    "score_T": [
+      12179519772.350042,
+      0.0,
+      12181154440.842033
+    ],
+    "score_norm_T": [
+      0.4999664486196546,
+      0.0,
+      0.5000335513803453
+    ],
+    "pst_table": [
+      0.9998658034835756,
+      0.34273405221229253,
+      0.0
+    ],
+    "pst_table_T": [
+      0.9998658034835756,
+      1.0000000000000002,
+      0.0
+    ],
+    "denom": 12181154440.842031,
+    "denom_T": 12181154440.842031,
+    "tss_sum": 28.0,
+    "tts_sum": 0.0,
+    "as_sum": 24.0,
+    "tss_sum_T": 28.0,
+    "tts_sum_T": 0.0,
+    "as_sum_T": 36.0,
+    "as_events": [
+      {
+        "gene": "ACC",
+        "t_gonia": "G2862.162",
+        "t_cyte": "G2862.159",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          7983152,
+          7983007
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.538
+      },
+      {
+        "gene": "ACC",
+        "t_gonia": "G2862.162",
+        "t_cyte": "G2862.79",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          7983152,
+          7983007
+        ],
+        "labels": [
+          "retain",
+          "removed"
+        ],
+        "weight": 0.174
+      },
+      {
+        "gene": "ACC",
+        "t_gonia": "G2862.159",
+        "t_cyte": "G2862.60",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          7983152,
+          7983007
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.083
+      },
+      {
+        "gene": "ACC",
+        "t_gonia": "G2862.79",
+        "t_cyte": "G2862.60",
+        "event_type": "intron_retention",
+        "sign": -1,
+        "coords": [
+          7983152,
+          7983007
+        ],
+        "labels": [
+          "removed",
+          "retain"
+        ],
+        "weight": 0.022
+      }
+    ]
+  },
+  "Actn": {
+    "gene_id": "G10450",
+    "transcript_ids": [
+      "G10450.15",
+      "G10450.34",
+      "G10450.35",
+      "G10450.20",
+      "G10450.36"
+    ],
+    "score": [
+      0.0,
+      0.0,
+      113456.12269069388
+    ],
+    "score_norm": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "score_T": [
+      146617.74845848564,
+      0.0,
+      163090.68703533825
+    ],
+    "score_norm_T": [
+      0.47340573150584864,
+      0.0,
+      0.5265942684941514
+    ],
+    "pst_table": [
+      0.0,
+      1.0000000000000002,
+      0.0
+    ],
+    "pst_table_T": [
+      0.8989952223741428,
+      1.0,
+      0.0
+    ],
+    "denom": 113456.12269069387,
+    "denom_T": 163090.68703533825,
+    "tss_sum": 0.0,
+    "tts_sum": 0.0,
+    "as_sum": 12.0,
+    "tss_sum_T": 12.0,
+    "tts_sum_T": 0.0,
+    "as_sum_T": 16.0,
+    "as_events": [
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.15",
+        "t_cyte": "G10450.20",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.012
+      },
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.15",
+        "t_cyte": "G10450.36",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.009
+      },
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.34",
+        "t_cyte": "G10450.20",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.003
+      },
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.36",
+        "t_cyte": "G10450.34",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.005
+      },
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.35",
+        "t_cyte": "G10450.20",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.016
+      },
+      {
+        "gene": "Actn",
+        "t_gonia": "G10450.35",
+        "t_cyte": "G10450.36",
+        "event_type": "mutually_exclusive",
+        "sign": -1,
+        "coords": [
+          2030215,
+          2029926,
+          2028750
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.012
+      }
+    ]
+  },
+  "Ada2b": {
+    "gene_id": "G7874",
+    "transcript_ids": [
+      "G7874.30",
+      "G7874.21",
+      "G7874.14"
+    ],
+    "score": [
+      5223710501.587856,
+      0.0,
+      5224505404.111666
+    ],
+    "score_norm": [
+      0.49996195989195746,
+      0.0,
+      0.5000380401080425
+    ],
+    "score_T": [
+      5223710501.587856,
+      448574877.98620623,
+      5224505404.111666
+    ],
+    "score_norm_T": [
+      0.4793806364905714,
+      0.0411657787041113,
+      0.47945358480531736
+    ],
+    "pst_table": [
+      0.9998478511433477,
+      1.0,
+      0.0
+    ],
+    "pst_table_T": [
+      0.9998478511433477,
+      1.0,
+      0.08585977873296476
+    ],
+    "denom": 5224505404.111666,
+    "denom_T": 5224505404.111666,
+    "tss_sum": 4.0,
+    "tts_sum": 0.0,
+    "as_sum": 6.0,
+    "tss_sum_T": 4.0,
+    "tts_sum_T": 4.0,
+    "as_sum_T": 6.0,
+    "as_events": [
+      {
+        "gene": "Ada2b",
+        "t_gonia": "G7874.14",
+        "t_cyte": "G7874.30",
+        "event_type": "alt_three_prime",
+        "sign": -1,
+        "coords": [
+          8238731,
+          8238252,
+          8238182
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.397
+      },
+      {
+        "gene": "Ada2b",
+        "t_gonia": "G7874.14",
+        "t_cyte": "G7874.21",
+        "event_type": "alt_three_prime",
+        "sign": -1,
+        "coords": [
+          8238731,
+          8238252,
+          8238182
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 2387.965
+      }
+    ]
+  },
+  "AdipoR": {
+    "gene_id": "G9291",
+    "transcript_ids": [
+      "G9291.85",
+      "G9291.14",
+      "G9291.16",
+      "G9291.24",
+      "G9291.3",
+      "G9291.40",
+      "G9291.51",
+      "G9291.65",
+      "G9291.66",
+      "G9291.15",
+      "G9291.35",
+      "G9291.58",
+      "G9291.7",
+      "G9291.88"
+    ],
+    "score": [
+      178287146192.77087,
+      18237707184.605183,
+      189531177877.7893
+    ],
+    "score_norm": [
+      0.4618167617097302,
+      0.0472410886194675,
+      0.4909421496708022
+    ],
+    "score_T": [
+      211660679656.31934,
+      189985349931.59518,
+      228696171892.1765
+    ],
+    "score_norm_T": [
+      0.33578694106046536,
+      0.3014003337956673,
+      0.3628127251438673
+    ],
+    "pst_table": [
+      0.9354941747058516,
+      0.9944929660722776,
+      0.09569545082482789
+    ],
+    "pst_table_T": [
+      0.9215116805564822,
+      0.9956794716873701,
+      0.8271433285617754
+    ],
+    "denom": 190580712326.54108,
+    "denom_T": 229688547765.88586,
+    "tss_sum": 84.0,
+    "tts_sum": 26.0,
+    "as_sum": 116.0,
+    "tss_sum_T": 112.0,
+    "tts_sum_T": 110.0,
+    "as_sum_T": 160.0,
+    "as_events": [
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.14",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 137.932
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.16",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 149.959
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.24",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 4167.642
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.3",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 655.261
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.40",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 472.644
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.51",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.012
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.65",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 297.148
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.85",
+        "t_cyte": "G9291.66",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.035
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.15",
+        "t_cyte": "G9291.85",
+        "event_type": "exon_skipping",
+        "sign": -1,
+        "coords": [
+          22546712,
+          22545783,
+          22545470
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 182.605
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.15",
+        "t_cyte": "G9291.85",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547659,
+          22547544,
+          22547123
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 182.605
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.24",
+        "t_cyte": "G9291.15",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547659,
+          22547544,
+          22547123
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.801
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.3",
+        "t_cyte": "G9291.15",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547659,
+          22547544,
+          22547123
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.072
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.40",
+        "t_cyte": "G9291.15",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547659,
+          22547544,
+          22547123
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 0.066
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.15",
+        "t_cyte": "G9291.51",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547544,
+          22547384,
+          22547123
+        ],
+        "labels": [
+          "proximal",
+          "distal"
+        ],
+        "weight": 82.285
+      },
+      {
+        "gene": "AdipoR",
+        "t_gonia": "G9291.15",
+        "t_cyte": "G9291.65",
+        "event_type": "alt_five_prime",
+        "sign": -1,
+        "coords": [
+          22547659,
+          22547544,
+          22547123
+        ],
+        "labels": [
+          "distal",
+          "proximal"
+        ],
+        "weight": 0.03
+      }
+    ]
+  },
+  "Afti": {
+    "gene_id": "G8531",
+    "transcript_ids": [
+      "G8531.44",
+      "G8531.90",
+      "G8531.79",
+      "G8531.98"
+    ],
+    "score": [
+      75294244621.6566,
+      0.0,
+      0.0
+    ],
+    "score_norm": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "score_T": [
+      75294244621.6566,
+      84915872154.58466,
+      61624706975.587135
+    ],
+    "score_norm_T": [
+      0.33941580202885535,
+      0.3827887376671841,
+      0.2777954603039606
+    ],
+    "pst_table": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "pst_table_T": [
+      0.8866739838175901,
+      0.7256998819790176,
+      0.999979414508856
+    ],
+    "denom": 75294244621.6566,
+    "denom_T": 84917620225.50378,
+    "tss_sum": 8.0,
+    "tts_sum": 0.0,
+    "as_sum": 0.0,
+    "tss_sum_T": 8.0,
+    "tts_sum_T": 6.0,
+    "as_sum_T": 6.0,
+    "as_events": []
+  }
+}

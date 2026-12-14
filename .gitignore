@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.DS_Store
+
+# Large raw inputs & generated outputs
+*.pkl
+*.tiff
+*.db
+*.sqlite
+*.sqlite3
+Results/
+GeneObjects/
+Inputs/
